@@ -1,1 +1,2 @@
 ![Latex Formulae](https://media.discordapp.net/attachments/221060219243855872/810455071565414420/unknown.png)
+![Hadamard Matrix](https://media.discordapp.net/attachments/221060219243855872/810456329717547018/unknown.png)
